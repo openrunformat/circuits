@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-24T03:25:32Z",
+  "generatedAt": "2026-12-19T12:08:14Z",
   "source": "https://github.com/openrunformat/circuits",
   "licence": "CC0-1.0",
   "circuits": [
@@ -299,6 +299,61 @@
       ],
       "attribution": [
         "CC BY 4.0 scne.es"
+      ]
+    },
+    {
+      "id": "JP-mihama",
+      "uid": "01a28da7-5bbf-7396-a70c-77685f04eaaf",
+      "aliases": [],
+      "name": "美浜サーキット",
+      "names": {
+        "en": "Mihama Circuit",
+        "ja": "美浜サーキット"
+      },
+      "country": "JP",
+      "location": {
+        "lat": 34.7630,
+        "lon": 136.8721
+      },
+      "website": "https://mihama-circuit.com",
+      "layouts": [
+        {
+          "id": "full",
+          "uid": "01a28da7-5fe0-7bd5-86c1-4487d0bf94cf",
+          "name": "Full course",
+          "direction": "cw",
+          "versions": [
+            {
+              "id": null,
+              "from": null,
+              "to": null,
+              "length_m": 1000,
+              "start": [
+                34.762900,
+                136.872535,
+                34.762863,
+                136.872400
+              ],
+              "finish": [
+                34.762900,
+                136.872535,
+                34.762863,
+                136.872400
+              ],
+              "splits": []
+            }
+          ]
+        }
+      ],
+      "external": [
+        {
+          "system": "wikidata",
+          "id": "Q11609170",
+          "scope": "circuit"
+        }
+      ],
+      "attribution": [
+        "国土地理院"
       ]
     }
   ]
