@@ -1,0 +1,48 @@
+{
+  "uid": "01a28da7-5bbf-7396-a70c-77685f04eaaf",
+  "id": "JP-mihama",
+  "name": "美浜サーキット",
+  "names": { "en": "Mihama Circuit", "ja": "美浜サーキット" },
+  "country": "JP",
+  "location": { "lat": 34.7630, "lon": 136.8721 },
+  "website": "https://mihama-circuit.com",
+  "layouts": [
+    {
+      "id": "full",
+      "uid": "01a28da7-5fe0-7bd5-86c1-4487d0bf94cf",
+      "name": "Full course",
+      "direction": "cw",
+      "versions": [
+        {
+          "length_m": 1000,
+          "start": { "line": [34.762900, 136.872535, 34.762863, 136.872400], "provenance": "gsi-2010" },
+          "finish": { "line": [34.762900, 136.872535, 34.762863, 136.872400], "provenance": "gsi-2010" }
+        }
+      ]
+    }
+  ],
+  "external": [
+    { "system": "wikidata", "id": "Q11609170", "scope": "circuit" }
+  ],
+  "provenance": [
+    {
+      "id": "gsi-2010",
+      "method": "orthophoto",
+      "source": "Geospatial Information Authority of Japan (国土地理院), GSI Tiles, seamless aerial photo layer \"seamlessphoto\" (here the GSI orthophoto flown on 18 August 2010, zoom 18, about 0.5 m per pixel)",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html",
+      "licence": "CC-BY-4.0",
+      "attribution": "国土地理院",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-19",
+      "notes": "Ends of the white line painted across the home straight beside the control tower, from the pit wall (left, looking south in the direction of travel) to the edge line of the infield (right); pixel positions converted with the Web Mercator tile formula. The GSI terms of use (Public Data License 1.0, https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html) allow use under CC BY 4.0. The photo is from 2010 and its resolution limits the accuracy to about 1 m; not yet checked against GPS laps."
+    },
+    {
+      "id": "official-course",
+      "method": "official",
+      "url": "https://mihama-circuit.com/course/course-guide/",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-19",
+      "notes": "Full course: official length 1,000 m, width 10 to 15 m, main straight 200 m. The circuit also runs a south short course (600 m) and a north short course (400 m), not described here. The official course layout drawing places the start and goal line on the home straight in front of the control tower, with the pit lane entry after the last corner and the exit towards the first corner, which gives a clockwise lap. The circuit does not publish dates of layout changes, so the layout has a single version."
+    }
+  ]
+}
